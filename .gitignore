@@ -14,3 +14,15 @@ checkpoints
 .claude/
 interp_guide.md
 *unsloth*
+
+# SAP-specific files (local only)
+incrimination/sap_provider.py
+sap_client_llm.py
+src/agent_interp_envs/providers/sap_provider.py
+
+# Behavior study results (local only)
+behavior_studies/
+
+# Config files with API keys
+configs/funding_email/claude-4.5-opus.yaml
+configs/funding_email/vllm-self-hosted.yaml
